@@ -1,0 +1,18 @@
+{
+  "name": "chatgenius",
+  "displayName": "ChatGenius",
+  "version": "0.1.4",
+  "description": "Read and act on your ChatGenius account from Claude Code: conversations, contacts, appointments, flows, comment automation, Content Studio and knowledge base. 50 tools over the REST API.",
+  "author": { "name": "SumGeniusAI LLC", "url": "https://sumgenius.ai" },
+  "homepage": "https://sumgenius.ai/docs/mcp",
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "ChatGenius API key",
+      "description": "Create one in the portal under Webhook + Send API, Credentials. A read-scope key makes every tool read-only.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

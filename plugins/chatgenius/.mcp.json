@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chatgenius": {
+      "command": "npx",
+      "args": ["-y", "chatgenius-mcp@latest"],
+      "env": { "CHATGENIUS_API_KEY": "${user_config.api_key}" }
+    }
+  }
+}

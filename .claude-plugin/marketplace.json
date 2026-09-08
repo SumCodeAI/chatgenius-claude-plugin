@@ -1,0 +1,15 @@
+{
+  "name": "sumgenius",
+  "description": "Official SumGeniusAI plugins for Claude Code.",
+  "owner": {
+    "name": "SumGeniusAI LLC",
+    "url": "https://sumgenius.ai"
+  },
+  "plugins": [
+    {
+      "name": "chatgenius",
+      "source": "./plugins/chatgenius",
+      "description": "ChatGenius tools for Claude Code: Instagram, Facebook, WhatsApp and SMS inbox, contacts, bookings, flows, posts and knowledge base."
+    }
+  ]
+}
