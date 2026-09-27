@@ -1,8 +1,8 @@
 {
   "name": "chatgenius",
   "displayName": "ChatGenius",
-  "version": "0.1.4",
-  "description": "Read and act on your ChatGenius account from Claude Code: conversations, contacts, appointments, flows, comment automation, Content Studio and knowledge base. 50 tools over the REST API.",
+  "version": "0.2.0",
+  "description": "Read and act on your ChatGenius account from Claude Code: conversations, contacts, appointments, flows, comment automation, Content Studio and knowledge base. 105 tools over the REST API.",
   "author": { "name": "SumGeniusAI LLC", "url": "https://sumgenius.ai" },
   "homepage": "https://sumgenius.ai/docs/mcp",
   "mcpServers": "./.mcp.json",

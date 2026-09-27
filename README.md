@@ -1,6 +1,6 @@
 # ChatGenius plugin for Claude Code
 
-Gives Claude Code 50 tools over your [ChatGenius](https://sumgenius.ai) account through the [chatgenius-mcp](https://www.npmjs.com/package/chatgenius-mcp) server.
+Gives Claude Code 105 tools over your [ChatGenius](https://sumgenius.ai) account through the [chatgenius-mcp](https://www.npmjs.com/package/chatgenius-mcp) server.
 
 ```
 claude plugin marketplace add SumCodeAI/chatgenius-claude-plugin
