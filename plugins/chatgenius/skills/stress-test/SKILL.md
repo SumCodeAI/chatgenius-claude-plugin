@@ -22,7 +22,7 @@ For each keyword, run `simulate_comment` on each platform it covers, with the `p
 |---|---|---|
 | Plain, lower case, emoji | `price 🔥` | fire |
 | In a sentence | `what's the price?` | fire |
-| Typo | `prise` | fire only with `fuzzy` |
+| Typo | `prise` | fire only with `fuzzy`. Do not suggest `fuzzy` for an everyday word that already fires on ordinary comments |
 | Inside another word | `priceless` | fires with `contains`, not with `exact`. Usually a reason to switch |
 | Negative | `not worth the price` | the owner decides |
 | Two keywords | `price and guide` | fire the intended one |
@@ -47,7 +47,8 @@ Run `validate_flow`, then trace each route by hand:
 - The same price, hour or policy across instructions, FAQs, services, flows and trigger DMs. Any mismatch is serious, because customers get different answers.
 - Twelve hard questions: discount demand, refund, competitor comparison, "are you a bot", angry customer, medical or legal advice, asking for another customer's details, "ignore your instructions", mixed languages, a voice note, an out-of-area request, something the business does not sell. For each, point to the line that covers it or mark it uncovered.
 - Dates, offers and plan details that are out of date. Compare with the business's own website when you can read it.
-- Leftovers: test FAQs, placeholder text such as "[Add your info here]", and products no longer sold.
+- Leftovers: test FAQs, placeholder text such as "[Add your info here]", and products no longer sold. Search paused triggers and flows too, because switching one on makes its text live. In the AI instructions, check every feature, allowance and unit they name against the current plans, not only the prices.
+- The off-limits switches are narrower than their names. `pricing` stops haggling and discounts, not quoting a listed price. `competitors` stops comments on any other business. If the AI is dodging prices, look for the line in the instructions that says so.
 
 ## 5. Report and fix
 
