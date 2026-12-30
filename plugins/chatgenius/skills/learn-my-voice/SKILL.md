@@ -8,7 +8,7 @@ argument-hint: "[optional: replies you are proud of]"
 
 ## 1. Collect only human replies
 
-Page `list_conversations`, then `list_messages`. Keep messages where `sender_type` is `owner_app` (typed in the Instagram or WhatsApp app) or `agent` (typed in the ChatGenius inbox). Exclude `bot`, `followup` and `broadcast`, or the AI will be learning from itself. Drop pasted templates, repeated text and one-word replies.
+Page `list_conversations`, then `list_messages`. Keep messages where `sender_type` is `owner_app` (typed in the Instagram or WhatsApp app) or `agent` (typed in the ChatGenius inbox). Exclude `bot`, `followup` and `broadcast`, or the AI will be learning from itself. `owner_app` also covers automatic messages sent by Instagram or another tool: skip any with `sender_name` "Sent by automation", anything sent within a few seconds of the customer's message, and any text that appears word for word in more than one thread. Drop shared posts, attachments without text, pasted templates and one-word replies.
 
 Aim for 40 or more across different situations. With under 15, say the sample is too small and ask the user to paste replies they like, or ten captions. If several people answer, ask whose voice to use.
 

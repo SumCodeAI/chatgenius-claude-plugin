@@ -11,9 +11,9 @@ Most content plans start from ideas. This one starts from what people already as
 ## 1. Gather the evidence
 
 - **Demand:** recent `list_conversations` and `list_messages`, `list_knowledge_gaps`, `list_handled_comments`. Count distinct people per question, not messages.
-- **Performance:** `list_post_performance` with `limit: 50`. Ask before `refresh_market_intel` if the numbers look old.
+- **Performance:** `list_post_performance` with `limit: 50`. It can return far fewer posts than the account has, with captions cut short, so say how many posts and which dates the numbers cover. Use `list_recent_posts` for full captions and older posts. Ask before `refresh_market_intel` if the numbers look old.
 - **Conversion:** `get_comment_trigger_stats` and `get_flow_analytics`, to see which posts brought DMs and not just views.
-- **Competitors:** `get_competitor_leaderboard` and `get_wins_and_opportunities`. If none are tracked, offer to add one.
+- **Competitors:** `get_competitor_leaderboard` and `get_wins_and_opportunities`. If none are tracked, offer to add one. Learn formats and topics from accounts of a similar size. Engagement rate against a much bigger account means little.
 - **Audience:** `get_audience_demographics`, when available.
 
 If a source is empty or not on the plan, say so and carry on with the rest.
@@ -25,7 +25,7 @@ Compare posts with the account's own median for that format, never with the aver
 Look for the gaps that matter:
 
 - Asked about often in DMs, never posted about
-- Strong reach and no way to respond
+- Strong reach and no way to respond, or a caption that asks for a keyword no trigger answers (check with `simulate_comment`)
 - Good DM results from a post most followers never saw: remake it with a new hook
 - A format competitors use more and do better with
 

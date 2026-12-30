@@ -35,9 +35,9 @@ Show the user the conversation as a readable script with branches, not JSON. Aft
 
 ## 5. Repair a flow that is losing people
 
-1. `get_flow_analytics` for 30 and 90 days, and `get_flow_definition`.
+1. `get_flow_analytics` for 30 and 90 days, and `get_flow_definition`. The numbers cover only the current version, so a flow republished recently can look empty. Check `other_version_runs_excluded` and `versions`, and pass `version` to read the one people actually used.
 2. Find the step with the largest number of people lost, not only the worst percentage.
-3. Read 10 to 20 sessions that ended there with `list_flow_events` and `node_key`, then `list_flow_session_events`. Open the matching conversations to see what people actually typed.
+3. Read 10 to 20 sessions that ended there with `list_flow_events` and `node_key` (oldest first, so set `since`), then `list_flow_session_events`. Open the matching conversations to see what people actually typed.
 4. Name the cause: wrong promise from the post, asking too early, unclear question, technical dead end, or simply the wrong people.
 5. Change one thing, save with `update_flow` as a draft, and show before and after. Analytics are kept per published version, so note the version number and compare the two later.
 

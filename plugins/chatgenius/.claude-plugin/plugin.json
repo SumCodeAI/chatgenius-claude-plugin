@@ -1,7 +1,7 @@
 {
   "name": "chatgenius",
   "displayName": "ChatGenius",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Build and run Instagram and Facebook DM automation with Claude: set up a whole account from your website, move over from ManyChat, launch campaigns, find lost leads, match your voice and stress-test it all. Uses your ChatGenius account.",
   "author": { "name": "SumGeniusAI LLC", "url": "https://sumgenius.ai" },
   "homepage": "https://sumgenius.ai/docs/mcp",

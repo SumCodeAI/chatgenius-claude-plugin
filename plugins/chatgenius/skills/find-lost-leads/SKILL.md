@@ -10,7 +10,9 @@ Read real conversations. Do not judge from counts alone.
 
 ## 1. Collect
 
-Call `get_account`. If nothing is connected, stop and give `setup.connect_url`. Take `get_overview` for the range, then page `list_conversations` with `updated_since`. Put these first: `awaiting_reply` true, status `escalated`, and anything with an email or phone. Read the threads with `list_messages`. For large inboxes read all priority threads plus an even sample of the rest across the period, up to about 100, and state both numbers. Skip spam, sellers and friends.
+Call `get_account`. If nothing is connected, stop and give `setup.connect_url`. Take `get_overview` for the range, then page `list_conversations` with `updated_since`. That also returns old threads that were only closed or archived in the range, so keep the ones whose `last_message_at` falls inside it. Put these first: `awaiting_reply` true, status `escalated`, and anything with an email or phone. Read the threads with `list_messages`. For large inboxes read all priority threads plus an even sample of the rest across the period, up to about 100, and state both numbers. Skip spam, sellers, friends and the owner's own test chats.
+
+`awaiting_reply` only means the other side wrote last. It is also true for a shared post, a "thanks" or another business's auto-reply, so read the thread before counting it.
 
 ## 2. Classify each thread
 
@@ -31,6 +33,8 @@ Call `get_account`. If nothing is connected, stop and give `setup.connect_url`. 
 If you cannot tell, mark it unknown. Do not call someone lost only because they stopped after getting what they needed.
 
 ## 3. Report
+
+If nobody showed buying intent, say that in one sentence with how many threads you read, and stop. Do not stretch weak threads into leads. A quiet inbox is a traffic problem, so offer `launch-campaign` or `plan-content` instead of fixes.
 
 Lead with one sentence: how many people showed buying intent, how many were lost, and the biggest cause. Then a table of causes with counts and one short quote each, with names left out of anything the user may share. Give money only if real prices are known, shown as "up to", with the math.
 
