@@ -8,7 +8,7 @@
   "repository": "https://github.com/SumCodeAI/chatgenius-claude-plugin",
   "license": "MIT",
   "keywords": ["instagram", "facebook", "whatsapp", "dm-automation", "comment-to-dm", "inbox", "chatgenius"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://sumgenius.ai/docs/mcp",
   "supportUrl": "https://sumgenius.ai/docs/mcp",
   "privacyPolicyUrl": "https://sumgenius.ai/privacy-policy",
