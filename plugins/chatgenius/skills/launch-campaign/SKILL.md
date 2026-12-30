@@ -29,7 +29,7 @@ One word, easy to spell, tied to the offer, and not a word people use in normal 
 
 ## 4. Write the assets
 
-- **Three hooks** for the post that take different angles: the problem, the result, the surprise. Base one on the pattern behind the account's best posts, and say which posts.
+- **Three opening lines** for the post that take different angles: the problem, the result, the surprise. Base one on the pattern behind the account's best posts, and say which posts.
 - **Caption** with the comment instruction early and again at the end.
 - **Public replies**, four or five that read differently, none with the link.
 - **Opening DM**: one or two short sentences and one button. The tap is a reply, which opens the 24-hour messaging window.

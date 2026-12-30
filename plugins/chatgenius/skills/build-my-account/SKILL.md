@@ -50,4 +50,4 @@ Write ten realistic customer messages: four easy, three vague or misspelled, two
 
 ## 7. Hand over
 
-Give a short list: live, saved but off, and waiting on the user. Channels are connected at `setup.connect_url`, and only the owner can turn the AI on at `setup.settings_url`. After the user says it is done, call `get_account` to confirm, run the `stress-test` skill, then offer to switch on each trigger and flow.
+Give a short list: live, saved but off, and waiting on the user. Channels are connected at `setup.connect_url`, and only the owner can turn the AI on, at the second link `get_account` returns under `setup`. After the user says it is done, call `get_account` to confirm, run the `stress-test` skill, then offer to switch on each trigger and flow.

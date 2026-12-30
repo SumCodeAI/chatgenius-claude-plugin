@@ -26,14 +26,14 @@ Look for the gaps that matter:
 
 - Asked about often in DMs, never posted about
 - Strong reach and no way to respond, or a caption that asks for a keyword no trigger answers (check with `simulate_comment`)
-- Good DM results from a post most followers never saw: remake it with a new hook
+- Good DM results from a post most followers never saw: remake it with a new opening line
 - A format competitors use more and do better with
 
 With fewer than about 10 posts in a format, call the pattern a guess.
 
 ## 3. Build the plan
 
-Default to a pace the user has actually kept, from their own posting history. For each post give: date, format, **the evidence that earned it a place**, the hook word for word, a beat by beat outline, the caption, the job it does (reach, trust or conversation), and the call to action.
+Default to a pace the user has actually kept, from their own posting history. For each post give: date, format, **the evidence that earned it a place**, the opening line word for word, a beat by beat outline, the caption, the job it does (reach, trust or conversation), and the call to action.
 
 Only conversation posts get a keyword. For those, define the trigger and DM, and check the word with `simulate_comment`. Reuse an existing trigger where the offer is the same, and watch the plan's live trigger limit.
 

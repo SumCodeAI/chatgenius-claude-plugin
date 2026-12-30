@@ -6,7 +6,7 @@ Build, launch and improve Instagram and Facebook DM automation by talking to Cla
 |---|---|
 | `build-my-account` | A complete setup from your website, price list or old chats: AI instructions, FAQs, services, triggers and a flow, approved on one sheet |
 | `switch-from-manychat` | Your old automations rebuilt from screenshots, a side by side parity report, and a cutover plan that avoids double replies |
-| `launch-campaign` | One offer turned into hooks, caption, keyword, public replies, DM flow, objection answers and a go-live check |
+| `launch-campaign` | One offer turned into opening lines, caption, keyword, public replies, DM flow, objection answers and a go-live check |
 | `design-dm-flow` | A branching flow built from tested blueprints, or a repair of the step where people drop off |
 | `find-lost-leads` | An audit of real conversations: who wanted to buy, why they were lost, the fixes, and win-back drafts |
 | `learn-my-voice` | An AI that writes like you, learned from your own replies and checked against ones it has not seen |
@@ -15,16 +15,11 @@ Build, launch and improve Instagram and Facebook DM automation by talking to Cla
 
 Nothing goes live until you approve it.
 
-Claude also gets the rest of the ChatGenius tools: contacts, bookings, flows, scheduled posts, competitor tracking and AI settings. WhatsApp and SMS conversations are included when your plan has those channels.
+Claude also gets the rest of the ChatGenius tools: contacts, bookings, flows, scheduled posts, competitor tracking and how the AI replies. WhatsApp and SMS conversations are included when your plan has those channels.
 
-## Install
+## Sign in
 
-```
-claude plugin marketplace add SumCodeAI/chatgenius-claude-plugin
-claude plugin install chatgenius@sumgenius
-```
-
-Sign in with your ChatGenius account when Claude asks. In Claude Code, run `/mcp` and pick ChatGenius. There is no API key to copy. The connection works on every ChatGenius plan, including Free.
+Sign in with your ChatGenius account when Claude asks. The connection works on every ChatGenius plan, including Free.
 
 ## Try it
 
@@ -36,7 +31,7 @@ Sign in with your ChatGenius account when Claude asks. In Claude Code, run `/mcp
 
 ## What it connects to and what it can do
 
-The plugin contains instructions and one remote server, `https://sumgenius.ai/api/mcp`, run by SumGeniusAI LLC. It runs no code on your computer and has no hooks. What you ask Claude to look up or change in ChatGenius goes to that server and nowhere else from this plugin.
+The plugin contains instructions and one remote server, `https://sumgenius.ai/api/mcp`, run by SumGeniusAI LLC. It runs no code on your computer. What you ask Claude to look up or change in ChatGenius goes to that server and nowhere else from this plugin.
 
 Some tools message real people, publish posts or change live automations. The skills tell Claude to show you the exact text and wait for your yes first. `find-lost-leads`, `learn-my-voice` and `plan-content` read your customer conversations to do their job. You approve access when you sign in.
 
