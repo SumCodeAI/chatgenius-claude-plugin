@@ -1,18 +1,17 @@
 {
   "name": "chatgenius",
   "displayName": "ChatGenius",
-  "version": "0.2.1",
-  "description": "Read and act on your ChatGenius account from Claude Code: conversations, contacts, appointments, flows, comment automation, Content Studio and knowledge base. 108 tools over the REST API.",
+  "version": "0.3.0",
+  "description": "Build and run Instagram and Facebook DM automation with Claude: set up a whole account from your website, move over from ManyChat, launch campaigns, find lost leads, match your voice and stress-test it all. Uses your ChatGenius account.",
   "author": { "name": "SumGeniusAI LLC", "url": "https://sumgenius.ai" },
   "homepage": "https://sumgenius.ai/docs/mcp",
-  "mcpServers": "./.mcp.json",
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "ChatGenius API key",
-      "description": "Create one in the portal under Webhook + Send API, Credentials. A read-scope key makes every tool read-only.",
-      "sensitive": true,
-      "required": true
-    }
-  }
+  "repository": "https://github.com/SumCodeAI/chatgenius-claude-plugin",
+  "license": "MIT",
+  "keywords": ["instagram", "facebook", "whatsapp", "dm-automation", "comment-to-dm", "inbox", "chatgenius"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://sumgenius.ai/docs/mcp",
+  "supportUrl": "https://sumgenius.ai/docs/mcp",
+  "privacyPolicyUrl": "https://sumgenius.ai/privacy-policy",
+  "termsOfServiceUrl": "https://sumgenius.ai/terms-of-service",
+  "mcpServers": "./.mcp.json"
 }

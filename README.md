@@ -1,10 +1,14 @@
-# ChatGenius plugin for Claude Code
+# ChatGenius plugin for Claude
 
-Gives Claude Code 108 tools over your [ChatGenius](https://sumgenius.ai) account through the [chatgenius-mcp](https://www.npmjs.com/package/chatgenius-mcp) server.
+Build, launch and improve Instagram and Facebook DM automation by talking to Claude. Eight skills: build an account from your website, switch from ManyChat, launch a campaign, design a flow, find lost leads, learn your voice, stress-test, and plan content.
 
 ```
 claude plugin marketplace add SumCodeAI/chatgenius-claude-plugin
 claude plugin install chatgenius@sumgenius
 ```
 
-You will be asked for your ChatGenius API key. Create one in the portal under **Webhook + Send API, Credentials**. Docs: https://sumgenius.ai/docs/mcp
+Sign in with your [ChatGenius](https://sumgenius.ai) account when Claude asks (in Claude Code, run `/mcp`). There is no API key to copy.
+
+What is inside, what it connects to and example requests: [plugins/chatgenius/README.md](plugins/chatgenius/README.md). Docs: https://sumgenius.ai/docs/mcp
+
+MIT license. Made by SumGeniusAI LLC, Las Vegas.
